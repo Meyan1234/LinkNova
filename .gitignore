@@ -1,0 +1,4 @@
+.env
+links.db
+__python__/
+.venv/

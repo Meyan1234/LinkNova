@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <title>LinkNova | کوتاه‌کننده لینک</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/"><span class="brand-mark">↗</span> LinkNova</a><span class="status"><i></i> سرویس فعال</span></header>
+    <section class="hero"><div class="eyebrow">LINK MANAGEMENT / MADE SIMPLE</div><h1>لینک‌های طولانی را<br><span>هوشمندانه کوتاه کن.</span></h1><p>لینک بساز، آمار کلیک‌ها را ببین و همه‌چیز را از یک داشبورد مدیریت کن.</p></section>
+    <section class="creator panel"><div class="section-heading"><div><span class="mini-label">ساخت لینک جدید</span><h2>لینک خودت را وارد کن</h2></div><span class="spark">✦</span></div>
+      <form id="create-form"><label for="url">آدرس مقصد</label><div class="url-row"><input id="url" type="url" placeholder="https://example.com/your-long-link" required dir="ltr"><button type="submit" id="submit-btn">کوتاه کن <span>↙</span></button></div>
+      <div class="alias-wrap"><label for="alias">شناسه دلخواه <small>(اختیاری)</small></label><div class="alias-row"><span dir="ltr" id="origin-preview">localhost:5000/</span><input id="alias" maxlength="40" placeholder="my-link" dir="ltr"></div></div>
+      <div id="notice" class="notice" role="status"></div>
+      <div id="created" class="created" hidden><div><small>لینک کوتاه شما</small><a id="created-url" href="#" target="_blank" rel="noopener"></a></div><button type="button" id="copy-created" class="secondary">کپی لینک</button></div>
+      </form>
+    </section>
+    <section class="stats-grid"><article class="stat panel"><span class="stat-icon">↗</span><span class="stat-label">کل لینک‌ها</span><strong id="total-links">—</strong><small>لینک‌های ثبت‌شده</small></article><article class="stat panel"><span class="stat-icon">⌁</span><span class="stat-label">مجموع کلیک‌ها</span><strong id="total-clicks">—</strong><small>بازدیدهای ثبت‌شده</small></article></section>
+    <section class="links-section"><div class="section-heading list-heading"><div><span class="mini-label">کتابخانه لینک‌ها</span><h2>لینک‌های اخیر</h2></div><div class="search"><span>⌕</span><input id="search" placeholder="جست‌وجو در لینک‌ها..."></div></div><div class="table-wrap panel"><table><thead><tr><th>لینک کوتاه</th><th>آدرس مقصد</th><th>کلیک</th><th>تاریخ ایجاد</th><th>عملیات</th></tr></thead><tbody id="links-body"><tr><td colspan="5" class="empty">در حال بارگذاری...</td></tr></tbody></table></div><div class="footnote">نمایش حداکثر ۵۰۰ لینک اخیر</div></section>
+    <footer>ساخته‌شده با <span>♥</span> و Python · LinkNova</footer>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>
